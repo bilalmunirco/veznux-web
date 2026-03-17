@@ -1,0 +1,38 @@
+{
+  "rewrites": [
+    {
+      "source": "/services",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/results",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/process",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/team",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/index.html"
+    }
+  ],
+  "env": {
+    "ADMIN_PASSWORD": "veznux2025",
+    "NEXT_PUBLIC_SUPABASE_URL": "https://kfwjeavpguochyihrtjp.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_IKjtv-Js2Ip6ythTL3GJjA_tUUhYsRr",
+    "SUPABASE_SERVICE_ROLE_KEY": "sb_secret_l0VeX_Mj_XRDJAF4xeYRqw_z5UD3A5f",
+    "VITE_SUPABASE_URL": "https://kfwjeavpguochyihrtjp.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable_IKjtv-Js2Ip6ythTL3GJjA_tUUhYsRr",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback"
+  }
+}

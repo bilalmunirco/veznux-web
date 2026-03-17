@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D14"/>
+      <stop offset="100%" stop-color="#0A0A0F"/>
+    </linearGradient>
+    <linearGradient id="slash1" x1="12" y1="18" x2="30" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00AEFF"/>
+      <stop offset="100%" stop-color="#0088CC"/>
+    </linearGradient>
+    <linearGradient id="slash2" x1="22" y1="18" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00AEFF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="42" y1="16" x2="52" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B00"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="44" y1="44" x2="52" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="100%" stop-color="#E8C76A"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <!-- Subtle border -->
+  <rect x="0.5" y="0.5" width="63" height="63" rx="15.5" stroke="#00AEFF" stroke-opacity="0.1"/>
+  <!-- Slash 1 -->
+  <path d="M12 44L24 18H30L18 44Z" fill="url(#slash1)" filter="url(#glow)"/>
+  <!-- Slash 2 -->
+  <path d="M22 44L34 18H40L28 44Z" fill="url(#slash2)" filter="url(#glow)"/>
+  <!-- Accent dot -->
+  <circle cx="48" cy="20" r="3.5" fill="url(#accent)" filter="url(#glow)"/>
+  <circle cx="48" cy="20" r="1" fill="#FFF" opacity="0.5"/>
+  <!-- Growth arrow -->
+  <path d="M44 44H52V36" stroke="url(#arrow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+</svg>
